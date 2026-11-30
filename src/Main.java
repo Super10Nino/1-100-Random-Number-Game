@@ -139,6 +139,9 @@ public class Main {
 				else if (gameQuitInput.equalsIgnoreCase("YES")) 
 				{
 					gameQuit = 3;
+					number = 0;
+					// To reset number for another go.
+					// Simple bug fix made on the third iteration of uploading this code.
 				} 
 				else 
 				{
